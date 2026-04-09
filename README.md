@@ -12,7 +12,6 @@ yusuf@hoze ───────────────────────
 
   OS:.............. Ubuntu · macOS · Windows
   Location:........ Istanbul, Türkiye
-  Commute:......... Yeşilköy → Beşiktaş, two wheels
   Role:............ Creative Technologist
   Focus:........... AI × Post-Production
 
@@ -25,8 +24,7 @@ yusuf@hoze ───────────────────────
 
 ─ Stack ─────────────────────────────────────────────────────
 
-  Image/Video:..... ComfyUI · Z-Image Turbo · Qwen Image Edit
-                    Higgsfield · Runway Gen-4
+  Image/Video:..... ComfyUI 
   LLM:............. Ollama · Claude · OpenClaw
   Hardware:........ DGX Spark ×2 · A6000 · Ubuntu
   Philosophy:...... local-first, offline, quiet
